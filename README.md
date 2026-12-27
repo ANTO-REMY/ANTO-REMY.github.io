@@ -1,8 +1,7 @@
-# ANTO-REMY.github.io
-Anthony Njenga's portfolio website
+# Anthony Njenga Portfolio
 
-This is a static HTML, CSS and JavaScript site published from the root of the
-`main` branch using GitHub Pages. Push updates to `main` to publish changes.
+Personal portfolio for Anthony Njenga, a full-stack software engineer.
 
-Add the CV PDF at `assets/Anthony-Njenga-CV.pdf` when available. The Remy Care
-Connect screenshot remains a placeholder until an approved image is added.
+**Live portfolio:** https://anto-remy.github.io/
+
+Built with plain HTML, CSS and JavaScript and deployed with GitHub Pages.
