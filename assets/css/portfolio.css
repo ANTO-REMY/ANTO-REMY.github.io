@@ -1137,23 +1137,12 @@ strong {
   text-align: center;
 }
 
-.project-screenshot-placeholder {
+.project-screenshot {
   width: min(100%, 480px);
-  aspect-ratio: 16 / 10;
-  display: grid;
-  place-content: center;
-  gap: 12px;
-  color: var(--muted);
-  background: var(--surface);
-  border: 1px dashed var(--border-strong);
+  height: auto;
+  object-fit: cover;
+  border: 1px solid var(--border-strong);
   border-radius: var(--radius);
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-}
-
-.project-screenshot-placeholder i {
-  color: var(--accent);
-  font-size: 2rem;
 }
 
 .project-screenshot-slot figcaption {
