@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anthony Njenga | Full-Stack Software Engineer</title>
+    <meta
+      name="description"
+      content="Anthony Njenga is a full-stack software engineer building web, mobile, backend and healthcare applications."
+    />
+    <meta name="author" content="Anthony Njenga" />
+    <meta property="og:title" content="Anthony Njenga | Full-Stack Software Engineer" />
+    <meta
+      property="og:description"
+      content="Anthony Njenga builds full-stack products with Python, TypeScript, Dart and Flutter."
+    />
+    <meta property="og:image" content="https://anto-remy.github.io/assets/images/anthony-avatar.jpg" />
+    <meta property="og:url" content="https://anto-remy.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anthony Njenga | Full-Stack Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Anthony Njenga builds full-stack products with Python, TypeScript, Dart and Flutter."
+    />
+    <meta name="theme-color" content="#0b0f14" />
+    <link rel="shortcut icon" href="assets/images/anthony-avatar.jpg" type="image/jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add("js");
+        var saved = null;
+        try {
+          saved = localStorage.getItem("theme");
+        } catch (e) {}
+        var prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+        var theme = saved === "light" || (saved !== "dark" && prefersLight) ? "light" : "dark";
+        root.setAttribute("data-theme", theme);
+        var themeColor = document.querySelector('meta[name="theme-color"]');
+        if (themeColor) {
+          themeColor.setAttribute("content", theme === "light" ? "#f7f8fa" : "#0b0f14");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="navbar" aria-label="Primary">
+      <div class="navbar-content">
+        <a href="#home" class="logo"
+          ><span class="prompt" aria-hidden="true">~/</span>anthony<span class="cursor" aria-hidden="true"></span
+        ></a>
+        <ul class="nav-links">
+          <li><a href="#about">about</a></li>
+          <li><a href="#experience">experience</a></li>
+          <li><a href="#projects">projects</a></li>
+          <li><a href="#stack">stack</a></li>
+          <li><a href="#education">education</a></li>
+          <li><a href="#contact">contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <!-- TODO: Add the CV PDF at this path. -->
+          <a
+            href="assets/Anthony-Njenga-CV.pdf"
+            class="btn btn-ghost btn-sm nav-cv"
+            download
+            ><i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a
+          >
+          <button class="theme-toggle" type="button">
+            <svg class="sun-icon" aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg class="moon-icon" aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+          <button class="mobile-menu-btn" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main">
+    <header class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              Building practical solutions with code.
+            </div>
+            <h1>Anthony Njenga</h1>
+            <p class="hero-role">
+              Full-Stack Software Engineer <span class="sep">//</span> Builder
+            </p>
+            <p class="hero-description">
+              I build practical, end-to-end software:
+              <strong>web applications</strong>,
+              <strong>mobile apps</strong>,
+              <strong>REST APIs</strong> and
+              <strong>data-driven products</strong>. My work spans React,
+              TypeScript, Python, Flask, Flutter and Docker.
+            </p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary"
+                ><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> View projects</a
+              >
+              <!-- TODO: Add the CV PDF at this path. -->
+              <a href="assets/Anthony-Njenga-CV.pdf" class="btn btn-ghost" download
+                ><i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a
+              >
+              <a
+                href="https://github.com/ANTO-REMY"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-ghost"
+                ><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a
+              >
+            </div>
+            <div class="hero-meta">
+              <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Nairobi</span>
+              <span><i class="fa-solid fa-code" aria-hidden="true"></i>Python · TypeScript · Dart</span>
+            </div>
+          </div>
+
+          <div class="terminal" role="region" aria-label="Terminal summary">
+            <div class="terminal-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="title">anthony@developer: ~</span>
+            </div>
+            <div class="terminal-body" id="terminal">
+              <div class="line cmd"><span class="t-prompt">➜</span> <span class="t-path">~</span> <span class="t-cmd">whoami</span></div>
+              <div class="line">anthony · full-stack software engineer</div>
+              <div class="line cmd"><span class="t-prompt">➜</span> <span class="t-path">~</span> <span class="t-cmd">cat stack.yaml</span></div>
+              <div class="line"><span class="t-key">frontend:</span> [react, typescript, tailwind]</div>
+              <div class="line"><span class="t-key">backend:</span>  [python, flask, fastapi, node]</div>
+              <div class="line"><span class="t-key">mobile:</span>   [flutter, dart]</div>
+              <div class="line"><span class="t-key">data:</span>     [postgresql, sqlite, redis]</div>
+              <div class="line"><span class="t-key">tools:</span>    [docker, git, github-actions]</div>
+              <div class="line cmd"><span class="t-prompt">➜</span> <span class="t-path">~</span> <span class="t-cmd">echo $FOCUS</span></div>
+              <div class="line"><span class="t-dim">ship useful systems · keep learning · solve real problems</span></div>
+              <div class="line last"><span class="t-prompt">➜</span> <span class="t-path">~</span> <span class="t-cursor"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-content reveal">
+          <figure class="about-photo">
+            <img
+              src="assets/images/anthony-avatar.jpg"
+              alt="Anthony Njenga"
+              width="460"
+              height="460"
+              loading="lazy"
+            />
+            <figcaption><span aria-hidden="true">●</span> Nairobi</figcaption>
+          </figure>
+          <div class="about-text">
+            <span class="section-label"><span class="num">01</span> // about</span>
+            <h2>Building practical solutions with code.</h2>
+            <p style="margin-top: 16px">
+              I’m a full-stack software engineer focused on turning ideas into
+              usable, reliable products. I work across the interface, API,
+              database and deployment layers, choosing tools that fit the
+              problem rather than chasing complexity.
+            </p>
+            <p>
+              My recent projects include a maternal health platform, an active
+              reading assistant, budgeting tools and mobile money-tracking
+              applications. I care about secure authentication, clear APIs,
+              thoughtful user experiences and maintainable code.
+            </p>
+            <div class="capabilities">
+              <div class="capability">
+                <i class="fa-solid fa-window-maximize" aria-hidden="true"></i>
+                <div><h3>Frontend development</h3><p>Responsive React and TypeScript interfaces.</p></div>
+              </div>
+              <div class="capability">
+                <i class="fa-solid fa-server" aria-hidden="true"></i>
+                <div><h3>Backend APIs</h3><p>Python, Flask, FastAPI and REST contracts.</p></div>
+              </div>
+              <div class="capability">
+                <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+                <div><h3>Mobile applications</h3><p>Cross-platform Flutter and Dart experiences.</p></div>
+              </div>
+              <div class="capability">
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
+                <div><h3>Data &amp; persistence</h3><p>PostgreSQL, SQLite, Redis and SQL modelling.</p></div>
+              </div>
+              <div class="capability">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                <div><h3>Secure access</h3><p>JWT, session authentication and role-based control.</p></div>
+              </div>
+              <div class="capability">
+                <i class="fa-brands fa-docker" aria-hidden="true"></i>
+                <div><h3>Developer tooling</h3><p>Docker, Git, GitHub Actions and clear documentation.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><span class="num">02</span> // experience</span>
+          <h2>Experience</h2>
+        </div>
+        <ol class="timeline reveal">
+          <li class="timeline-item current">
+            <div class="timeline-head">
+              <h3>Software Engineer <span class="at">@ Homebit Hub Ltd</span></h3>
+              <span class="timeline-dates">May 2025 - Present · Remote</span>
+            </div>
+            <ul>
+              <li>Built production microservices in Go and TypeScript with gRPC.</li>
+              <li>Developed a KYC onboarding pipeline with third-party integrations.</li>
+              <li>Worked on UI/UX for registration, matching and onboarding.</li>
+              <li>Cut server response times by <strong>40%</strong>.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">Go</span><span class="chip">TypeScript</span>
+              <span class="chip">gRPC</span>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-head">
+              <h3>Software Developer Intern <span class="at">@ PayApp, Inc.</span></h3>
+              <span class="timeline-dates">Feb - May 2025</span>
+            </div>
+            <ul>
+              <li>Built Node.js APIs for payments, transactions and accounts.</li>
+              <li>Integrated payment gateways.</li>
+              <li>Participated in code reviews and unit testing.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">Node.js</span><span class="chip">Payments</span>
+              <span class="chip">Unit testing</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><span class="num">03</span> // projects</span>
+          <h2>Selected systems &amp; applications</h2>
+          <p>Projects from my GitHub repositories, covering healthcare, reading tools and personal finance.</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">all</button>
+          <button class="filter-btn" type="button" data-filter="platform" aria-pressed="false">platform</button>
+          <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">mobile</button>
+          <button class="filter-btn" type="button" data-filter="backend" aria-pressed="false">backend</button>
+        </div>
+
+        <div class="sys-group">
+          <h3 class="group-title"><span class="hash">#</span> featured</h3>
+          <article class="case reveal remy-featured" data-cat="platform">
+            <div class="case-body">
+              <div class="sys-head">
+                <span class="sys-rank" aria-hidden="true">01</span>
+                <div class="sys-title">
+                  <span class="sys-type">Digital health · Maternal and child health</span>
+                  <h3>Remy Care Connect</h3>
+                </div>
+                <div class="sys-links">
+                  <a href="https://github.com/ANTO-REMY/remy-care-connect" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> source
+                  </a>
+                  <a href="https://github.com/ANTO-REMY/remy-care-connect-backend" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> API
+                  </a>
+                </div>
+              </div>
+              <p class="sys-summary">
+                A digital health platform connecting pregnant mothers,
+                community health workers and nurse supervisors.
+              </p>
+              <ul class="sys-points">
+                <li>Machine-learning work includes Transformer-based NLP, XGBoost and Prophet.</li>
+              </ul>
+              <div class="chips">
+                <span class="chip hl">React</span><span class="chip">TypeScript</span>
+                <span class="chip">Python</span><span class="chip">FastAPI</span>
+              </div>
+            </div>
+            <figure class="case-arch project-screenshot-slot">
+              <div class="project-screenshot-placeholder">
+                <i class="fa-regular fa-image" aria-hidden="true"></i>
+                <span>Screenshot placeholder</span>
+              </div>
+              <figcaption>TODO: Add an approved Remy Care Connect screenshot.</figcaption>
+            </figure>
+          </article>
+          <div class="sys-grid compact">
+            <article class="sys-card reveal" data-cat="backend">
+              <div class="sys-head">
+                <span class="sys-rank">02</span>
+                <div class="sys-title">
+                  <span class="sys-type">Healthcare REST API</span>
+                  <h3>RemyCare Backend</h3>
+                </div>
+                <div class="sys-links">
+                  <a href="https://github.com/ANTO-REMY/remy-care-connect-backend" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> source</a>
+                </div>
+              </div>
+              <p class="sys-summary">Flask healthcare API with hybrid authentication, role-based access for mothers, CHWs and nurses, Redis and Docker support.</p>
+              <div class="chips"><span class="chip hl">Python</span><span class="chip">Flask</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Docker</span></div>
+            </article>
+
+            <article class="sys-card reveal" data-cat="platform">
+              <div class="sys-head">
+                <span class="sys-rank">03</span>
+                <div class="sys-title">
+                  <span class="sys-type">Accessibility prototype</span>
+                  <h3>Clarity-Read</h3>
+                </div>
+                <div class="sys-links">
+                  <a href="https://github.com/ANTO-REMY/clarity-read" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> source</a>
+                </div>
+              </div>
+              <p class="sys-summary">Active reading assistant for people with dyslexia, combining synchronized audio, visual highlighting and instant comprehension supports.</p>
+              <div class="chips"><span class="chip hl">TypeScript</span><span class="chip">React</span><span class="chip">HCI</span><span class="chip">Web Audio</span></div>
+            </article>
+
+            <article class="sys-card reveal" data-cat="mobile">
+              <div class="sys-head">
+                <span class="sys-rank">04</span>
+                <div class="sys-title">
+                  <span class="sys-type">Personal finance mobile app</span>
+                  <h3>M-Tracker 2.0</h3>
+                </div>
+                <div class="sys-links">
+                  <a href="https://github.com/ANTO-REMY/M-tracker-2.0" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> source</a>
+                </div>
+              </div>
+              <p class="sys-summary">Cross-platform money tracker for income and expense records, categories, monthly summaries and CSV export.</p>
+              <div class="chips"><span class="chip hl">Flutter</span><span class="chip">Dart</span><span class="chip">Python</span><span class="chip">JWT</span></div>
+            </article>
+
+            <article class="sys-card reveal" data-cat="backend">
+              <div class="sys-head">
+                <span class="sys-rank">05</span>
+                <div class="sys-title">
+                  <span class="sys-type">Budget management API</span>
+                  <h3>Budgetter API</h3>
+                </div>
+                <div class="sys-links">
+                  <a href="https://github.com/ANTO-REMY/budget_app_backend" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> source</a>
+                </div>
+              </div>
+              <p class="sys-summary">Flask REST API with users, categories, transactions, budgets, savings goals and recurring transactions.</p>
+              <div class="chips"><span class="chip hl">Python</span><span class="chip">Flask</span><span class="chip">SQLite</span><span class="chip">JWT</span></div>
+            </article>
+
+            <article class="sys-card reveal" data-cat="mobile">
+              <div class="sys-head">
+                <span class="sys-rank">06</span>
+                <div class="sys-title">
+                  <span class="sys-type">Budget application</span>
+                  <h3>BudgetPro</h3>
+                </div>
+                <div class="sys-links">
+                  <a href="https://github.com/ANTO-REMY/budgetpro" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> source</a>
+                </div>
+              </div>
+              <p class="sys-summary">Flutter application for organizing budgets and tracking personal spending patterns.</p>
+              <div class="chips"><span class="chip hl">Flutter</span><span class="chip">Dart</span><span class="chip">Mobile</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><span class="num">04</span> // stack</span>
+          <h2>Tools I use</h2>
+        </div>
+        <div class="stack-grid reveal">
+          <div class="stack-category"><h3>languages</h3><div class="stack-tags">
+            <span>Python</span><span>TypeScript</span><span>Dart</span><span>JavaScript</span><span>Go</span><span>PHP</span><span>PowerShell</span>
+          </div></div>
+          <div class="stack-category"><h3>frontend</h3><div class="stack-tags">
+            <span>React</span><span>Vite</span><span>Tailwind CSS</span><span>HTML</span><span>CSS</span>
+          </div></div>
+          <div class="stack-category"><h3>backend</h3><div class="stack-tags">
+            <span>Flask</span><span>FastAPI</span><span>Node.js</span><span>gRPC</span><span>NATS</span><span>REST APIs</span><span>JWT</span>
+          </div></div>
+          <div class="stack-category"><h3>mobile &amp; data</h3><div class="stack-tags">
+            <span>Flutter</span><span>PostgreSQL</span><span>MongoDB</span><span>SQLite</span><span>Redis</span>
+          </div></div>
+          <div class="stack-category"><h3>delivery</h3><div class="stack-tags">
+            <span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>Docker</span><span>Kubernetes</span><span>AWS</span>
+          </div></div>
+          <div class="stack-category"><h3>platform</h3><div class="stack-tags">
+            <span>Linux</span><span>Firebase</span><span>Postman</span><span>VS Code</span>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><span class="num">05</span> // education</span>
+          <h2>Education</h2>
+        </div>
+        <div class="cred-grid reveal">
+          <article class="cred-card">
+            <h3><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> degree</h3>
+            <ul class="cred-list">
+              <li>
+                <div>
+                  <span class="what">BSc Applied Computer Science</span>
+                  <span class="where">Daystar University</span>
+                </div>
+                <span class="when">2022-2026</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><span class="num">06</span> // contact</span>
+          <h2>Let’s build something useful.</h2>
+          <p>Interested in working together or learning more about my projects? Get in touch.</p>
+        </div>
+        <div class="contact-content reveal">
+          <div class="contact-info">
+            <div class="contact-methods">
+              <a href="mailto:antoremyempire@gmail.com" class="contact-method"><span class="k">email</span><span class="v">antoremyempire@gmail.com</span></a>
+              <div class="contact-method"><span class="k">location</span><span class="v">Nairobi · remote</span></div>
+              <a href="https://github.com/ANTO-REMY" class="contact-method" target="_blank" rel="noopener"><span class="k">github</span><span class="v">github.com/ANTO-REMY</span></a>
+            </div>
+            <div class="social-links">
+              <a href="https://github.com/ANTO-REMY" target="_blank" rel="noopener" class="social-link" aria-label="GitHub profile"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/in/anthony-njenga-9b47742b7/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+              <a href="mailto:antoremyempire@gmail.com" class="social-link" aria-label="Email Anthony Njenga"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <!-- TODO: Replace TODO_FORM_ID with the Formspree form ID. -->
+          <form class="contact-form" action="https://formspree.io/f/TODO_FORM_ID" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">name</label>
+                <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">email</label>
+                <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project or opportunity" required />
+            </div>
+            <div class="form-group">
+              <label for="message">message</label>
+              <textarea id="message" name="message" placeholder="What would you like to build?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> send message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <span>© <span id="year">2026</span> Anthony</span>
+          <div class="footer-links">
+            <a href="#about">about</a>
+            <a href="#experience">experience</a>
+            <a href="#projects">projects</a>
+            <a href="#stack">stack</a>
+            <a href="#education">education</a>
+            <a href="#contact">contact</a>
+          </div>
+          <span>hand-built · plain HTML, CSS &amp; JS</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/portfolio.js"></script>
+  </body>
+</html>
