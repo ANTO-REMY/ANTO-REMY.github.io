@@ -270,16 +270,83 @@
         <div class="filters reveal" role="group" aria-label="Filter projects">
           <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">all</button>
           <button class="filter-btn" type="button" data-filter="platform" aria-pressed="false">platform</button>
+          <button class="filter-btn" type="button" data-filter="ml" aria-pressed="false">machine learning</button>
           <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">mobile</button>
           <button class="filter-btn" type="button" data-filter="backend" aria-pressed="false">backend</button>
         </div>
 
         <div class="sys-group">
           <h3 class="group-title"><span class="hash">#</span> featured</h3>
-          <article class="case reveal remy-featured" data-cat="platform">
+          <article class="case reveal remy-featured" data-cat="ml">
             <div class="case-body">
               <div class="sys-head">
                 <span class="sys-rank" aria-hidden="true">01</span>
+                <div class="sys-title">
+                  <span class="sys-type">Applied machine learning · Maternal health</span>
+                  <h3>MARS — Maternal Assessment Risk System</h3>
+                </div>
+                <div class="sys-links">
+                  <a href="https://github.com/ANTO-REMY/MARS-Maternal-Assessment-Risk-System" target="_blank" rel="noopener" aria-label="View MARS source code on GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> source
+                  </a>
+                </div>
+              </div>
+              <p class="sys-summary">
+                A maternal health risk predictor trained on the UCI Maternal
+                Health Risk dataset. Its Random Forest model classifies input
+                measurements into low-, mid- and high-risk categories, with a
+                Streamlit interface for interactive predictions.
+              </p>
+              <p class="sys-summary">
+                This is an educational prediction demo, not a medical diagnosis
+                or substitute for professional care.
+              </p>
+              <ul class="sys-points">
+                <li>Notebook workflow for data exploration, preprocessing, model training and evaluation.</li>
+                <li>Uses feature scaling and label encoding as part of the prediction pipeline.</li>
+                <li>The repository README reports 86.21% test accuracy for the final model.</li>
+              </ul>
+              <div class="chips">
+                <span class="chip hl">Python</span><span class="chip">scikit-learn</span>
+                <span class="chip">Random Forest</span><span class="chip">Streamlit</span>
+                <span class="chip">Pandas</span><span class="chip">Jupyter</span>
+              </div>
+            </div>
+            <aside class="case-arch" aria-label="MARS machine learning stack">
+              <div class="arch-label"><span>model workflow</span><span>python · ml</span></div>
+              <div class="arch">
+                <div class="arch-tier">
+                  <span class="tier-name">data</span>
+                  <div class="arch-nodes"><div class="node">UCI maternal health dataset</div></div>
+                </div>
+                <div class="arch-arrow" aria-hidden="true"></div>
+                <div class="arch-tier">
+                  <span class="tier-name">prepare</span>
+                  <div class="arch-nodes">
+                    <div class="node">StandardScaler</div>
+                    <div class="node">LabelEncoder</div>
+                  </div>
+                </div>
+                <div class="arch-arrow" aria-hidden="true"></div>
+                <div class="arch-tier">
+                  <span class="tier-name">model</span>
+                  <div class="arch-nodes"><div class="node core">Random Forest Classifier</div></div>
+                </div>
+                <div class="arch-arrow" aria-hidden="true"></div>
+                <div class="arch-tier">
+                  <span class="tier-name">app</span>
+                  <div class="arch-nodes"><div class="node">Streamlit risk prediction</div></div>
+                </div>
+              </div>
+              <div class="arch-ext">
+                <b>tooling:</b> Python · scikit-learn · Pandas · NumPy · Jupyter
+              </div>
+            </aside>
+          </article>
+          <article class="case reveal remy-featured" data-cat="platform">
+            <div class="case-body">
+              <div class="sys-head">
+                <span class="sys-rank" aria-hidden="true">02</span>
                 <div class="sys-title">
                   <span class="sys-type">Digital health · Maternal and child health</span>
                   <h3>Remy Care Connect</h3>
@@ -320,7 +387,7 @@
           <div class="sys-grid compact">
             <article class="sys-card reveal" data-cat="backend">
               <div class="sys-head">
-                <span class="sys-rank">02</span>
+                <span class="sys-rank">03</span>
                 <div class="sys-title">
                   <span class="sys-type">Healthcare REST API</span>
                   <h3>RemyCare Backend</h3>
@@ -335,7 +402,7 @@
 
             <article class="sys-card reveal" data-cat="platform">
               <div class="sys-head">
-                <span class="sys-rank">03</span>
+                <span class="sys-rank">04</span>
                 <div class="sys-title">
                   <span class="sys-type">Accessibility prototype</span>
                   <h3>Clarity-Read</h3>
@@ -350,7 +417,7 @@
 
             <article class="sys-card reveal" data-cat="mobile">
               <div class="sys-head">
-                <span class="sys-rank">04</span>
+                <span class="sys-rank">05</span>
                 <div class="sys-title">
                   <span class="sys-type">Personal finance mobile app</span>
                   <h3>M-Tracker 2.0</h3>
@@ -365,7 +432,7 @@
 
             <article class="sys-card reveal" data-cat="backend">
               <div class="sys-head">
-                <span class="sys-rank">05</span>
+                <span class="sys-rank">06</span>
                 <div class="sys-title">
                   <span class="sys-type">Budget management API</span>
                   <h3>Budgetter API</h3>
@@ -380,7 +447,7 @@
 
             <article class="sys-card reveal" data-cat="mobile">
               <div class="sys-head">
-                <span class="sys-rank">06</span>
+                <span class="sys-rank">07</span>
                 <div class="sys-title">
                   <span class="sys-type">Budget application</span>
                   <h3>BudgetPro</h3>
@@ -412,6 +479,9 @@
           </div></div>
           <div class="stack-category"><h3>backend</h3><div class="stack-tags">
             <span>Flask</span><span>FastAPI</span><span>Node.js</span><span>gRPC</span><span>NATS</span><span>REST APIs</span><span>JWT</span>
+          </div></div>
+          <div class="stack-category"><h3>machine learning &amp; data science</h3><div class="stack-tags">
+            <span>scikit-learn</span><span>Random Forest</span><span>XGBoost</span><span>Transformer-based NLP</span><span>Prophet</span><span>Pandas</span><span>NumPy</span><span>Jupyter</span><span>Streamlit</span><span>Matplotlib</span><span>Seaborn</span>
           </div></div>
           <div class="stack-category"><h3>mobile &amp; data</h3><div class="stack-tags">
             <span>Flutter</span><span>PostgreSQL</span><span>MongoDB</span><span>SQLite</span><span>Redis</span>
